@@ -1,0 +1,6 @@
+{
+  "name": "Ótica Salém",
+  "description": "Ótica Salém: exame de vista computadorizado, diversas armações, atendimento à domicílio e aceitamos todos os cartões. Atendimento de Segunda a Sábado.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

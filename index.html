@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="pt-BR" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Ótica Salém | Exame de Vista, Armações e Domicílio</title>
+    <meta
+      name="description"
+      content="Ótica Salém: exame de vista computadorizado, diversas armações, atendimento à domicílio e aceitamos todos os cartões. Atendimento de Segunda a Sábado."
+    />
+    <meta name="theme-color" content="#FAF9FC" />
+    <meta name="color-scheme" content="light dark" />
+
+    <!-- Favicon & Touch Icon -->
+    <link rel="icon" type="image/jpeg" href="https://i.postimg.cc/ZnqJF5p2/logo.jpg" />
+    <link rel="apple-touch-icon" href="https://i.postimg.cc/ZnqJF5p2/logo.jpg" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:site_name" content="Ótica Salém" />
+    <meta property="og:title" content="Ótica Salém | Exame de Vista, Armações e Domicílio" />
+    <meta
+      property="og:description"
+      content="Ótica Salém: exame de vista computadorizado, diversas armações, atendimento à domicílio e aceitamos todos os cartões. Atendimento de Segunda a Sábado."
+    />
+    <meta property="og:image" content="https://i.postimg.cc/ZnqJF5p2/logo.jpg" />
+    <meta property="og:image:alt" content="Logotipo oficial da Ótica Salém" />
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Ótica Salém | Exame de Vista, Armações e Domicílio" />
+    <meta
+      name="twitter:description"
+      content="Exame de vista computadorizado, diversas armações, atendimento à domicílio e pagamento em todos os cartões. Segunda a Sábado."
+    />
+    <meta name="twitter:image" content="https://i.postimg.cc/ZnqJF5p2/logo.jpg" />
+
+    <!-- Google Fonts: Outfit (display) + Plus Jakarta Sans (body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Anti-flash theme initialization (Light Mode by default on first visit) -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('otica-salem-theme');
+          var isDark = saved === 'dark';
+          var root = document.documentElement;
+          if (isDark) {
+            root.classList.add('dark');
+          } else {
+            root.classList.remove('dark');
+          }
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) {
+            meta.setAttribute('content', isDark ? '#0F0D1E' : '#FAF9FC');
+          }
+        } catch (e) {}
+      })();
+    </script>
+
+    <!-- Schema.org Structured Data (only verified real information) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Optician",
+        "name": "Ótica Salém",
+        "image": "https://i.postimg.cc/ZnqJF5p2/logo.jpg",
+        "telephone": "+55-81-98770-6514",
+        "hasMap": "https://maps.app.goo.gl/Pmwy8zT6M1HGAiFh7",
+        "sameAs": ["https://www.instagram.com/oticasalemm/"],
+        "openingHours": "Mo-Sa",
+        "paymentAccepted": "Todos os cartões",
+        "description": "Ótica Salém: diversas armações, exame de vista computadorizado, atendimento à domicílio e aceitamos todos os cartões. Atendimento de Segunda a Sábado."
+      }
+    </script>
+  </head>
+  <body class="bg-[#FAF9FC] text-[#16122B] dark:bg-[#0F0D1E] dark:text-[#F4F3FA] antialiased selection:bg-[#D8E226]/35 selection:text-[#16122B] dark:selection:text-[#F4F3FA]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
